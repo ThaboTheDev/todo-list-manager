@@ -1,0 +1,20 @@
+[
+  {
+    "Description": "Buy groceries",
+    "IsComplete": false,
+    "DueDate": "2025-09-15",
+    "Priority": "High"
+  },
+  {
+    "Description": "Finish C# project",
+    "IsComplete": true,
+    "DueDate": null,
+    "Priority": "Low"
+  },
+  {
+    "Description": "walk dog",
+    "IsComplete": false,
+    "DueDate": null,
+    "Priority": null
+  }
+]

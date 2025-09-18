@@ -1,0 +1,6 @@
+{
+  "C_Cpp.copilotHover": "disabled",
+  "chat.agent.enabled": false,
+  "chat.commandCenter.enabled": false,
+  "telemetry.feedback.enabled": false
+}

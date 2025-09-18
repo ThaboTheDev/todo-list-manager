@@ -1,0 +1,14 @@
+/home/thabothedev/dev/ToDo-List_Manager/bin/Debug/net9.0/ToDo-List_Manager
+/home/thabothedev/dev/ToDo-List_Manager/bin/Debug/net9.0/ToDo-List_Manager.deps.json
+/home/thabothedev/dev/ToDo-List_Manager/bin/Debug/net9.0/ToDo-List_Manager.runtimeconfig.json
+/home/thabothedev/dev/ToDo-List_Manager/bin/Debug/net9.0/ToDo-List_Manager.dll
+/home/thabothedev/dev/ToDo-List_Manager/bin/Debug/net9.0/ToDo-List_Manager.pdb
+/home/thabothedev/dev/ToDo-List_Manager/obj/Debug/net9.0/ToDo-List_Manager.GeneratedMSBuildEditorConfig.editorconfig
+/home/thabothedev/dev/ToDo-List_Manager/obj/Debug/net9.0/ToDo-List_Manager.AssemblyInfoInputs.cache
+/home/thabothedev/dev/ToDo-List_Manager/obj/Debug/net9.0/ToDo-List_Manager.AssemblyInfo.cs
+/home/thabothedev/dev/ToDo-List_Manager/obj/Debug/net9.0/ToDo-List_Manager.csproj.CoreCompileInputs.cache
+/home/thabothedev/dev/ToDo-List_Manager/obj/Debug/net9.0/ToDo-List_Manager.dll
+/home/thabothedev/dev/ToDo-List_Manager/obj/Debug/net9.0/refint/ToDo-List_Manager.dll
+/home/thabothedev/dev/ToDo-List_Manager/obj/Debug/net9.0/ToDo-List_Manager.pdb
+/home/thabothedev/dev/ToDo-List_Manager/obj/Debug/net9.0/ToDo-List_Manager.genruntimeconfig.cache
+/home/thabothedev/dev/ToDo-List_Manager/obj/Debug/net9.0/ref/ToDo-List_Manager.dll

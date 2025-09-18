@@ -91,4 +91,3 @@ TodoApp/
 - Add notifications for overdue tasks
 
 - Export tasks to CSV
-# todo-list-manager
